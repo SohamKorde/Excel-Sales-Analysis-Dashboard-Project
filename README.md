@@ -1,2 +1,2 @@
-# Excel-Sales-Analysis-Dashboard-Project
-SohamKorde/Excel-Sales-Dashboard-Project
+# Excel-Sales-Analysis-Dashboard
+SohamKorde/Excel-Sales-Dashboard
